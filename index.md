@@ -5,6 +5,4 @@ title: Home
 
 ## About me
 
-[A sentence or two about what you study and what you like working on.] [One more
-sentence about what you are looking for: an internship, a research group, a team
-to build things with.]
+Hi, I am Kathy, a second year undergraduate student studying Mechanical Engineering with an interest in Biomechanics! I am currently looking for an internship. In my spare time, I enjoy photography, badminton, and hanging out with my friends.
