@@ -1,22 +1,31 @@
 ---
 layout: project
-title: Constructing a Lightweight Pedestrian Bridge
-description: Designed a bridge over a narrow bridge for the local Ithaca community. 
+title: Lightweight Pedestrian Bridge
+description: Designed a bridge over a narrow gorge for the local Ithaca community. 
 technologies:
   - Table values from textbooks
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/radio-machine-cad.jpg
-imagealt: A picture of my designed bridge's sketch.
+image: /assets/images/bridge-project/front-cover.png
+imagealt: A picture that demonstrates how my designed bridge is supposed to look like in real life.
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
+Intro: "I was hired to...." Talk about design restraints and safety concerns. Talk
 
-I was hired um to make a bridge...
+Design process and intital sketches: talk about the initial parameters that I set down
 
-blablabla
+![Photo of Initial Sketches]({{ "/assets/images/bridge-project/initial-sketch.png" | relative_url }}){: .inline-image-l} 
 
-I was inspired by this old radio when I made this rendering:
+{% comment %}
+    This is how u insert image properly... i think
+{% endcomment %}
 
-![Photo of old radio]({{ "/assets/images/old-radio.jpg" | relative_url }}){: .inline-image-l}
+Showcase my plan and the things i need to find: insert plan image 
+
+{% comment %}
+    ![Photo of Plan and Find]({{ "/assets/images/bridge-project/plan.png" | relative_url }}){: .inline-image-l} 
+{% endcomment %}
+
+
+
+
 
