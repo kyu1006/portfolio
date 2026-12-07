@@ -1,15 +1,15 @@
 ---
 layout: project
 title: Lightweight Pedestrian Bridge
-description: Designed a bridge over a narrow gorge for the local Ithaca community. 
+description: Designed a truss assembly and configuration for a lightweight pedestrain bridge over a narrow bridge in Ithaca, NY.
 technologies:
   - Table values from textbooks
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/bridge-project/front-cover.png
+image: /assets/images/bridge-project/bridge-front-cover.png
 imagealt: A picture that demonstrates how my designed bridge is supposed to look like in real life.
 ---
 
-As a culminating project in my ENGRD 2020: Statics and Mechanics of Materials, I was hired to design a lightweight pedestrain bridge over a narrow gorge in Ithaca, NY. The goal of this project is to design a suitable truss assembly, such as each truss member's length, cross sectional area, and material, while minimizing the weight of the entire bridge. 
+As a culminating project in my ENGRD 2020: Statics and Mechanics of Materials class, I was hired to design a lightweight pedestrain bridge over a narrow gorge in Ithaca, NY. The goal of this project is to design a suitable truss assembly, such as each truss member's length, cross sectional area, and material, while minimizing the weight of the entire bridge. 
 
 For this project, I was given the following parameters:
 
