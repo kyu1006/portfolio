@@ -9,22 +9,23 @@ image: /assets/images/bridge-project/front-cover.png
 imagealt: A picture that demonstrates how my designed bridge is supposed to look like in real life.
 ---
 
-Intro: "I was hired to...." Talk about design restraints and safety concerns. Talk
+As a culminating project in my ENGRD 2020: Statics and Mechanics of Materials, I was hired to design a lightweight pedestrain bridge over a narrow gorge in Ithaca, NY. The goal of this project is to design a suitable truss assembly, such as each truss member's length, cross sectional area, and material, while minimizing the weight of the entire bridge. 
 
-Design process and intital sketches: talk about the initial parameters that I set down
+For this project, I was given the following parameters:
 
-![Photo of Initial Sketches]({{ "/assets/images/bridge-project/initial-sketch.png" | relative_url }}){: .inline-image-l} 
+![Photo of Given Design Parameters]({{ "/assets/images/bridge-project/bridge-design-requirements.png" | relative_url }}){: .inline-image-c } 
+
+From here, I researched possible bridge designs that are suitable for lightweight pedestrian bridges and found the following bridge configurations:
+
+![Photo of Examplar Bridge Configurations]({{ "/assets/images/bridge-project/bridge-config-examples.png" | relative_url }}){: .inline-image-c } 
+
+Out of all of the above examplar design configurations, I chose to utilize the Pratt configuration on the top left corner. I chose this configuration because it is a fairly simple design that is commonly used but is more unique than just a Warren configuration.
+
+From here, in accordance with the given design parameters, I sketched out the bridge with its dimensions and rough appearance with the truss members:
 
 {% comment %}
-    This is how u insert image properly... i think
+    ![Photo of Examplar Bridge Configurations]({{ "/assets/images/bridge-project/initial-bridge-design.png" | relative_url }}){: .inline-image-c } 
 {% endcomment %}
-
-Showcase my plan and the things i need to find: insert plan image 
-
-{% comment %}
-    ![Photo of Plan and Find]({{ "/assets/images/bridge-project/plan.png" | relative_url }}){: .inline-image-l} 
-{% endcomment %}
-
 
 
 
