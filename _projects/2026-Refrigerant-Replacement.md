@@ -31,17 +31,17 @@ For this project, the calculations for the R-134a refrigerant's pressure and rel
 | Compressor isentropic efficiency | 0.75 |
 | Expansion valve | Isenthalpic |
 
-**R-134a State Properties**
+**R-134a's State Properties**
 
 | State | Description | **P** (bar abs) | **T** (ºC) | **h** (kJ/kg) |
-| --- | --- |
-| 1 | Saturated vapor, compressor inlet |3.626 | 5 | 250.665 |
+| --- | --- | --- | --- | --- |
+| 1 | Saturated vapor, compressor inlet | 3.626 | 5 | 250.665 |
 | 2s | Isentropic compressor outlet | 13.189 | - | 277.33
-| 2 | Actual compressor outlet |13.189 | - | 286.22 |
-| 3 | Saturated liquid, condenser outlet |13.189 | 50 | 121.465 |
-| 4 | Expansion-valve outlet |3.626 | - | 121.465 |
+| 2 | Actual compressor outlet | 13.189 | - | 286.22 |
+| 3 | Saturated liquid, condenser outlet | 13.189 | 50 | 121.465 |
+| 4 | Expansion-valve outlet | 3.626 | - | 121.465 |
 
-**R-134a Baseline Summary**
+**R-134a's Baseline Summary**
 
 | **Quantity** | **R-134a result** |
 | --- | --- |
@@ -55,7 +55,6 @@ For this project, the calculations for the R-134a refrigerant's pressure and rel
 | Condenser Heat Rejection (kW) | 8.29 |
 | Compressor Inlet Volume Flow (m^3/h) | 10.19 |
 | Compressor Pressure Ratio | 3.64 |
-
 
 **Part A: Determining the R-1234yf's operating pressures**
 
@@ -77,6 +76,18 @@ These pressures then gave me the compressor pressure ratio of 3.49, which is les
 In this section, I proceeded to determine specific state values for R-1234yf for states 1, 3, 4, 2s, and 2. My work is shown below:
 
 ![Photo of Given Design Parameters]({{ "/assets/images/refrig-replacement-project/refrig-partb.png" | relative_url }}){: .inline-image-c } 
+
+Therefore:
+
+**R-1234yf's State Properties**
+
+| State | Description | **P** (bar abs) | **T** (ºC) | **h** (kJ/kg) | **s** (kJ/kgK) | **v** (m^3/kg) |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Saturated vapor, compressor inlet | 3.73 | 5 | 366.50 | 1.599 | 0.0482 |
+| 2s | Isentropic compressor outlet | 13.02 | - | 388.32 | 1.599 | 0 |
+| 2 | Actual compressor outlet | 13.02 | - | 395.59 | - | - |
+| 3 | Saturated liquid, condenser outlet | 13.02 | 50 | 269.85 | - | - |
+| 4 | Expansion-valve outlet | 3.73 | 5 | 121.465 | - | - |
 
 **Part C: Calculating R-1234yf's system performance**
 
@@ -100,7 +111,6 @@ Below is a table that puts the performance of R-134a and R-1234yf side by side f
 | Condenser Heat Rejection (kW) | 8.29 | 8.456 |
 | Compressor Inlet Volume Flow (m^3/h) | 10.19 | 11.52 |
 | Compressor Pressure Ratio | 3.64 | 3.49 |
-
 
 **Part D: Evaluating the Conversion**
 
