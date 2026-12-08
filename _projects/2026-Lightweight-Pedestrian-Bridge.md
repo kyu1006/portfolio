@@ -32,7 +32,7 @@ In accordance with the given design parameters, the below showcases a preliminar
 Calculations for the reaction forces at the supports using force and moment equilibriums:
 
 <p align="center">
-  <img src="/assets/images/bridge-project/bridge-reactionforcesfbd.png" alt="Image description" width="500">
+  <img src="/assets/images/bridge-project/bridge-reactionforcesfbd.png" alt="Reaction Force Calculations" width="500">
 </p>
 
 Then, I drew another FBD that is focused on the truss assembly and found the tension and compression forces in each member using force equilibrium and the method of joints. Since I chose a symmetrical design and divided the bridge into 6 parts of equal length (2 meters), each downward force at the truss joints is 4.29 N. In addition, there is also the maximum downward load of 30 N. For this project, I defined tension as positive and compression as negative. 
