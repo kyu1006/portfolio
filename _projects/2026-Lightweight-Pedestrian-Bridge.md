@@ -17,23 +17,17 @@ For this project, I was given the following parameters:
 
 From here, I researched possible bridge designs that are suitable for lightweight pedestrian bridges and found the following bridge configurations:
 
-<p align="center">
-  <img src="/assets/images/bridge-project/bridge-config-examples.png" alt="Photo of Examplar Bridge Configurations" width="500">
-</p>
+![Photo of Examplar Bridge Configurations]({{ "/assets/images/bridge-project/bridge-config-examples.png" | relative_url }}){: .inline-image-c } 
 
 Out of all the above examplar design configurations, I chose to utilize the Pratt configuration on the top left corner. I chose this configuration because it is a fairly simple design that can cut down weight but still be stable.
 
 In accordance with the given design parameters, the below showcases a preliminary sketch of the bridge with its dimensions and rough appearance with the truss members:
 
-<p align="center">
-  <img src="/assets/images/bridge-project/bridge-initial-sketch.png" alt="Photo of Initial Bridge Sketch/Design" width="500">
-</p>
+![Photo of Initial Bridge Design]({{ "/assets/images/bridge-project/bridge-initial-sketch.png" | relative_url }}){: .inline-image-c } 
 
 Calculations for the reaction forces at the supports using force and moment equilibriums:
 
-<p align="center">
-  <img src="/assets/images/bridge-project/bridge-reactionforcesfbd.png" alt="Reaction Force Calculations" width="500">
-</p>
+![Photo of Reaction Force Calculations]({{ "/assets/images/bridge-project/bridge-reactionforcesfbd.png" | relative_url }}){: .inline-image-c } 
 
 Then, I drew another FBD that is focused on the truss assembly and found the tension and compression forces in each member using force equilibrium and the method of joints. Since I chose a symmetrical design and divided the bridge into 6 parts of equal length (2 meters), each downward force at the truss joints is 4.29 N. In addition, there is also the maximum downward load of 30 N. For this project, I defined tension as positive and compression as negative. 
 

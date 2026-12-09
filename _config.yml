@@ -9,7 +9,6 @@
 # Site Settings
 title                    : Kathy Yao's Portfolio
 name                     : Kathy Yao
-baseurl: "/portfolio"
 # One line about you. It appears under your name on the home page, and it is
 # what search engines and messaging apps show when someone shares your link.
 description              : Second year Mechanical Engineering Student at Cornell University
